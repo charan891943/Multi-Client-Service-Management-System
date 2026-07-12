@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employees</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+   
+<nav>
+    <h2>Multi Client Service</h2>
+
+    <ul>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="clients.html">Clients</a></li>
+        <li><a href="employees.html">Employees</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="clients">
+
+    <h1>Employee Management</h1>
+
+    <button>Add Employee</button>
+    <input type="text" id="searchEmployee" placeholder="Search Employee">
+
+    <table id="employeeTable">
+        <tbody>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Role</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Ravi</td>
+            <td>Development</td>
+            <td>Frontend Developer</td>
+            <td>
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+            </td>
+        </tr>
+
+    </tbody>
+
+    </table>
+
+</section>
+
+<script src="js/employees.js"></script>
+
+</body>
+</html>
